@@ -14,6 +14,7 @@
 - Reader tasks and expected outcomes:
 - Scope, exclusions and constraints:
 - Research basis and important limitations:
+- Editorial profile, intended register, language/locale conventions and permitted page-level variations:
 
 ## Route map
 
@@ -29,6 +30,7 @@ Distinguish required pages from explicitly conditional optional pages. Mark prop
 
 - Distinct value and primary intent; secondary topics:
 - Required coverage / ordered material sections and IDs:
+- Depth and editorial emphasis (reader need, not a word quota):
 - Optional groups and permitted alternatives:
 - Evidence references, needs, gaps and treatment (include claim/source IDs and applicable scope):
 - Required and preferred contextual links (destination/anchor and purpose):
