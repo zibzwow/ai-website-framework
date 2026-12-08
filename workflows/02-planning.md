@@ -1,6 +1,6 @@
 # Concept planning — AWDF-005.1–005.5
 
-Status: all five professional planning standards are available in draft. Concept can be prepared and reviewed under this revision if its actual inputs, requirements and visual evidence are satisfied. All lifecycle instructions are now available in draft. The method is not yet validated on real agents; automated QA tools remain planned.
+Status: all five professional planning standards are available in draft. Concept can be prepared and reviewed under this revision if its actual inputs, requirements and visual evidence are satisfied. All lifecycle instructions are now available in draft. The method is not yet validated on real agents; a static QA utility is available.
 
 ## Inputs
 

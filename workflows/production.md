@@ -1,6 +1,6 @@
 # AWDF-006.3 — Integrated production and Definition of Done
 
-Status: complete lifecycle instruction set in draft, not validated team methodology. Follow [AGENTS.md](../AGENTS.md), [orchestration](orchestration.md), [INDEX.md](../INDEX.md) and [governance](../decision-rules/governance.md). This overview connects existing normative modules; it does not duplicate their detailed requirements or create a new runtime. The reusable QA toolkit and actual agent pilots are planned.
+Status: complete lifecycle instruction set in draft, not validated team methodology. Follow [AGENTS.md](../AGENTS.md), [orchestration](orchestration.md), [INDEX.md](../INDEX.md) and [governance](../decision-rules/governance.md). This overview connects existing normative modules; it does not duplicate their detailed requirements or create a new runtime. The [static QA toolkit](../tools/README.md) is available; actual agent pilots are planned.
 
 ## 1. One specialist journey
 
@@ -15,7 +15,7 @@ The agent leads work across stages in the same or a new conversation. Reuse actu
 | Release | [Release](05-release.md), applicable hosting and target, public package plus internal handoff, actual production evidence | Specific deployment and indexing authority may be given with Gate 2. Manual authorized deployment is supported. Never imply success from approval alone |
 | Maintenance | [Maintenance](06-maintenance.md), scoped source changes, regression checks, new candidate/permissions when needed | No unrelated reapproval; review affected protected decisions and final release identity |
 
-Record state and material decisions at each transition. The two ordinary gates do not prohibit additional decisions required by actual changes, permissions or material gaps. Preparing an isolated candidate is a QA activity, not publication and not an additional approval gate. If any mandatory module or capability is missing, provide only the genuinely achievable scoped work. The planned AWDF-007 toolkit is not itself a mandatory dependency: equivalent actual checks are acceptable.
+Record state and material decisions at each transition. The two ordinary gates do not prohibit additional decisions required by actual changes, permissions or material gaps. Preparing an isolated candidate is a QA activity, not publication and not an additional approval gate. If any mandatory module or capability is missing, provide only the genuinely achievable scoped work. The AWDF-007 toolkit is not itself a mandatory dependency: equivalent actual checks are acceptable.
 
 ## 2. Definition of Done — candidate
 

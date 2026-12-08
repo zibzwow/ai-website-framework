@@ -1,6 +1,6 @@
 # AWDF-006.1 — Development standard
 
-Status: draft for review. Normative source, build, local preview, security and maintainability requirements. Follow the [development workflow](../workflows/03-development.md), [product](product.md), [editorial](editorial.md), [knowledge](knowledge.md), [SEO](seo.md), [design](design.md) and [governance](../decision-rules/governance.md). Follow the [release standard](release.md) for candidate preparation and hosting. Follow [integrated QA](../workflows/04-quality-assurance.md) after development; reusable QA tools remain planned. This document does not authorize deployment or claim a validated production workflow.
+Status: draft for review. Normative source, build, local preview, security and maintainability requirements. Follow the [development workflow](../workflows/03-development.md), [product](product.md), [editorial](editorial.md), [knowledge](knowledge.md), [SEO](seo.md), [design](design.md) and [governance](../decision-rules/governance.md). Follow the [release standard](release.md) for candidate preparation and hosting. Follow [integrated QA](../workflows/04-quality-assurance.md) after development; a [static QA utility](../tools/README.md) is available. This document does not authorize deployment or claim a validated production workflow.
 
 ## 1. Architecture decision
 

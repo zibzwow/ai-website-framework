@@ -1,6 +1,6 @@
 # Integrated quality assurance — AWDF-006.3
 
-Status: draft for review. Aggregates actual evidence against [Definition of Done](production.md), [release standard](../standards/release.md), professional standards, [development](../standards/development.md) and [governance](../decision-rules/governance.md). This is an evidence-based gate, not a required new test runner. AWDF-007 portable tools remain planned. Use available tools or equivalent actual checks; do not invent tool output.
+Status: draft for review. Aggregates actual evidence against [Definition of Done](production.md), [release standard](../standards/release.md), professional standards, [development](../standards/development.md) and [governance](../decision-rules/governance.md). This is an evidence-based gate, not a required new test runner. The [AWDF-007 static QA utility](../tools/README.md) is available. Use it or equivalent actual checks; do not invent tool output.
 
 ## 1. Establish candidate and scope
 
@@ -15,6 +15,8 @@ Reconcile source, actual preview, approved Blueprint, decisions, source evidence
 5. Release contract: use RELEASE.md, exact public inventory/manifest, applicable config and target assumptions, extracted package if applicable, access/index policy, rollback plan and unresolved production checks. Distinguish readiness from deployment permission and actual live behavior.
 
 Checks may be parallelized with actual available agents/tools if safe, but shared source writes and approval references must remain consistent. No mandatory external model, extra app, or independent reviewer. Reuse a single actual check across reports; link references instead of re-running or copying full results just to populate tables.
+
+Run the static utility on the isolated release root with the approved canonical origin and route inventory. When available, also supply the separate preview root. Store its JSON output outside public roots. Link actual static findings and manifest digest in QA.md; do not copy all rows or count a static PASS as editorial, visual, server, security or integrated QA approval. Use the tool's documented scope, review warnings and perform all remaining applicable checks.
 
 ## 3. Finding and check states
 
