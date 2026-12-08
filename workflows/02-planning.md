@@ -1,6 +1,6 @@
 # Concept planning — AWDF-005.1–005.5
 
-Status: all five professional planning standards are available in draft. Concept can be prepared and reviewed under this revision if its actual inputs, requirements and visual evidence are satisfied. This is not a validated production workflow; Development and Release modules remain planned.
+Status: all five professional planning standards are available in draft. Concept can be prepared and reviewed under this revision if its actual inputs, requirements and visual evidence are satisfied. This is not a validated production workflow; Development instructions are available in draft; release and integrated QA modules remain planned.
 
 ## Inputs
 
@@ -15,7 +15,7 @@ Read the project brief, source inventory, state, decisions, [product standard](.
 5. Follow the design workflow's Concept procedure: develop a site-specific art direction, demonstrate the intended home and representative materially distinct page layouts at desktop and mobile, and plan image slots. Record actual visual references, design tokens, accessibility constraints and unresolved asset needs. Use a lightweight, local, non-production concept prototype where useful; do not start full site implementation or claim that a mockup is a finished website.
 6. Assemble [BLUEPRINT.md](../templates/BLUEPRINT.md) with the SEO map, editorial direction, [ART-DIRECTION.md](../templates/ART-DIRECTION.md), visual references and [IMAGE-PLAN.md](../templates/IMAGE-PLAN.md) in the separate workspace. Record protected decisions, explicitly allowed variance, unresolved items and references to actual evidence. Keep documentation proportional to site complexity. Do not require separate human approvals for each module.
 7. Present the proposed concept concisely: site type and rationale, route map, representative page structure, navigation, actual visual direction references and media plan, important evidence limitations and significant decisions. Ask for explicit approval of the actual reviewed concept only when the full applicable requirements are met. If not, offer a clearly limited product draft and record outstanding modules; no development gate is satisfied by that partial review.
-8. Save state, decisions and exact reviewed references according to project-state/governance rules. Once full Concept approval is recorded, proceed to Development if its modules and permissions are available.
+8. Save state, decisions and exact reviewed references according to project-state/governance rules. Once full Concept approval is recorded, follow [development](03-development.md) if the required modules and permissions are available. Do not equate development completion with full QA or release readiness.
 
 ## Exit criteria
 

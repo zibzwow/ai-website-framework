@@ -1,6 +1,6 @@
 # Design production — direction → visual concept → assets → implementation review
 
-Status: draft for review. Subworkflow of Concept, Development, QA and Maintenance. Follow [design standard](../standards/design.md), [product](../standards/product.md), [knowledge](../standards/knowledge.md), [SEO](../standards/seo.md), [orchestration](orchestration.md) and [governance](../decision-rules/governance.md). This module does not authorize full development or external publication. Development/release execution modules are pending.
+Status: draft for review. Subworkflow of Concept, Development, QA and Maintenance. Follow [design standard](../standards/design.md), [product](../standards/product.md), [knowledge](../standards/knowledge.md), [SEO](../standards/seo.md), [orchestration](orchestration.md) and [governance](../decision-rules/governance.md). This module does not authorize full development or external publication. Follow the [development workflow](03-development.md) for source implementation. Release and integrated QA remain pending.
 
 ## A. Concept (before full development)
 

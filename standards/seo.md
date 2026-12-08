@@ -1,6 +1,6 @@
 # AWDF-005.4 — SEO standard
 
-Status: draft for review. Normative on-page and technical search quality requirements for AWDF sites. This is not a ranking guarantee or a link-acquisition playbook. Apply [product](product.md), [knowledge](knowledge.md), [editorial](editorial.md), [SEO workflow](../workflows/seo-production.md), and [governance](../decision-rules/governance.md). Deployment implementation and infrastructure-specific checks belong to AWDF-006; automated QA to AWDF-007.
+Status: draft for review. Normative on-page and technical search quality requirements for AWDF sites. This is not a ranking guarantee or a link-acquisition playbook. Apply [product](product.md), [knowledge](knowledge.md), [editorial](editorial.md), [SEO workflow](../workflows/seo-production.md), and [governance](../decision-rules/governance.md). See [development standard](development.md) for source/build requirements. Deployment implementation and infrastructure-specific checks belong to AWDF-006.2; automated QA to AWDF-007.
 
 ## 1. Objective and scope
 
@@ -52,7 +52,7 @@ Use accurate JSON-LD when applicable; identify actual site, publisher, page and 
 
 ## 8. Performance and page experience
 
-Internal target for static builds: Lighthouse mobile Performance >=90 on representative routes, or a documented, explicitly reviewed exception; review desktop too. Record tool/version, route, build identity, settings/device/network, actual report and measurement limitations. Include home and distinct materially heavier page/layout types; repeat anomalous results under comparable settings. Aim for good field CWV: LCP <=2.5s, INP <=200ms, CLS <=0.1 at the 75th percentile when sufficient field data exists. Lab results are diagnostic, not field CWV: use measured LCP/CLS and TBT as a lab diagnostic; TBT is not INP. Mark unavailable field data not measured, not zero or passed. Lighthouse SEO score is not a full SEO audit. Avoid oversized critical assets and unstable layouts; follow the [design standard](design.md) and development standard for detailed implementation and visual/performance checks.
+Internal target for static builds: Lighthouse mobile Performance >=90 on representative routes, or a documented, explicitly reviewed exception; review desktop too. Record tool/version, route, build identity, settings/device/network, actual report and measurement limitations. Include home and distinct materially heavier page/layout types; repeat anomalous results under comparable settings. Aim for good field CWV: LCP <=2.5s, INP <=200ms, CLS <=0.1 at the 75th percentile when sufficient field data exists. Lab results are diagnostic, not field CWV: use measured LCP/CLS and TBT as a lab diagnostic; TBT is not INP. Mark unavailable field data not measured, not zero or passed. Lighthouse SEO score is not a full SEO audit. Avoid oversized critical assets and unstable layouts; follow the [design standard](design.md) and [development standard](development.md) for detailed implementation and visual/performance checks.
 
 ## 9. SEO acceptance and post-release boundary
 

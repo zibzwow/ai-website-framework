@@ -1,6 +1,6 @@
 # AWDF-002 — Agent orchestration
 
-Status: draft for review. Normative behavioral instructions for agents using AWDF; not executable code. Adaptive discovery is available in [01-discovery.md](01-discovery.md). State and governance are available in [project state](../decision-rules/project-state.md) and [decision governance](../decision-rules/governance.md). Product, knowledge, editorial, SEO and design planning are available in [02-planning.md](02-planning.md). The [editorial production workflow](editorial-production.md) defines writing/review; the [SEO workflow](seo-production.md) covers research, on-page and technical review; the [design workflow](design-production.md) covers art direction, asset production and visual review. Development and release modules remain planned. Use INDEX.md to determine availability.
+Status: draft for review. Normative behavioral instructions for agents using AWDF; not executable code. Adaptive discovery is available in [01-discovery.md](01-discovery.md). State and governance are available in [project state](../decision-rules/project-state.md) and [decision governance](../decision-rules/governance.md). Product, knowledge, editorial, SEO and design planning are available in [02-planning.md](02-planning.md). The [editorial production workflow](editorial-production.md) defines writing/review; the [SEO workflow](seo-production.md) covers research, on-page and technical review; the [design workflow](design-production.md) covers art direction, asset production and visual review. The [development workflow](03-development.md) covers editable source and local preview. Release and integrated QA/maintenance modules remain planned. Use INDEX.md to determine availability.
 
 ## 1. Operating loop
 
@@ -42,7 +42,7 @@ Before each stage, check required modules in INDEX.md. A planned, unavailable or
 | Discovery | Adaptive discovery; knowledge standard and library catalog |
 | Concept | Planning; product, knowledge, SEO research/workflow, editorial, design workflow and standard; applicable playbook (limited planning draft if actual mandatory inputs/modules or required visual evidence are unavailable) |
 | Development | Development workflow and standard; editorial production, SEO workflow, design workflow and applicable knowledge, content, SEO and design standards |
-| QA | QA workflow; relevant standards; verification tools when available |
+| QA | Integrated QA workflow; relevant standards; verification tools when available (local development checks are not a full QA gate) |
 | Release | Release workflow and standard; QA and deployment evidence |
 | Maintenance | Maintenance workflow; relevant standards and regression QA |
 | State and approval handling | Project state and governance rules throughout |
