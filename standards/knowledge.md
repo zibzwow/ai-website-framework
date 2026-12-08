@@ -55,7 +55,7 @@ Freshness is claim-specific. Before public release recheck time-sensitive materi
 
 ## 6. Project integration
 
-Discovery records selected snapshots, their scope, unresolved gaps and what was actually inspected. Concept maps material reader requirements to evidence IDs, identifies missing sources and decides whether to research, narrow, omit, defer or block. Editorial production will use the same references and qualifiers; the separate editorial standard defines prose and review. Before QA/release, compare actual claims against the selected evidence, review freshness, public-use eligibility and any changed source inputs. Document the results, not just a generic "verified" checkbox.
+Discovery records selected snapshots, their scope, unresolved gaps and what was actually inspected. Concept maps material reader requirements to evidence IDs, identifies missing sources and decides whether to research, narrow, omit, defer or block. Editorial production uses the same references and qualifiers; see the [editorial standard](editorial.md) and [production workflow](../workflows/editorial-production.md) for prose and review. Before QA/release, compare actual claims against the selected evidence, review freshness, public-use eligibility and any changed source inputs. Document the results, not just a generic "verified" checkbox.
 
 If evidence for a required topic is unavailable, do not fill the gap with generic prose presented as fact. Propose a narrower truthful page or a change to the approved plan according to governance. For nonessential material, omission may be appropriate within approved variance. A known factual or rights issue blocks the affected action even when a prior decision approved the design/content.
 
