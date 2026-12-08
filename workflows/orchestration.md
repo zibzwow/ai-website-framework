@@ -1,6 +1,6 @@
 # AWDF-002 — Agent orchestration
 
-Status: draft for review. Normative behavioral instructions for agents using AWDF; not executable code. Detailed discovery, state, professional standards and release workflows are separate modules. Use INDEX.md to determine availability.
+Status: draft for review. Normative behavioral instructions for agents using AWDF; not executable code. Adaptive discovery is available in [01-discovery.md](01-discovery.md). State, professional standards and release workflows are separate modules. Use INDEX.md to determine availability.
 
 ## 1. Operating loop
 
@@ -39,7 +39,7 @@ Before each stage, check required modules in INDEX.md. A planned, unavailable or
 
 | Stage | Required module families once implemented |
 |---|---|
-| Discovery | Adaptive discovery; knowledge selection |
+| Discovery | Adaptive discovery; knowledge selection for full compliance (planned); minimal input inventory is defined in discovery |
 | Concept | Planning; product, SEO, editorial, design; applicable playbook |
 | Development | Development workflow and standard; applicable content, SEO and design standards |
 | QA | QA workflow; relevant standards; verification tools when available |

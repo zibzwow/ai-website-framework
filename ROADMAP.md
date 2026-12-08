@@ -1,6 +1,6 @@
 # AWDF roadmap
 
-Status: proposed. AWDF-001 architecture accepted for continuation by the Product Owner in conversation; PR #1 remains unmerged. AWDF-002 draft is proposed for review.
+Status: proposed. AWDF-001 architecture accepted for continuation by the Product Owner in conversation; PR #1 remains unmerged. AWDF-002 accepted for continuation by the Product Owner in conversation; PR #2 remains unmerged. AWDF-003 draft is proposed for review.
 
 | ID | Deliverable | Acceptance target |
 |---|---|---|
@@ -15,4 +15,4 @@ Status: proposed. AWDF-001 architecture accepted for continuation by the Product
 
 v1.0 readiness: validated workflow, no blocking defects in pilot release candidates, no mandatory manual coding, documented limitations and a measured attempt at the 120-minute target. Test at least one junior-led pilot and test portability across available agents before claiming team-wide readiness.
 
-Next proposed task after AWDF-002 approval: AWDF-003. Do not implement all future modules at once.
+Next proposed task after AWDF-003 approval: AWDF-004. Do not implement all future modules at once.
