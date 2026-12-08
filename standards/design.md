@@ -1,6 +1,6 @@
 # AWDF-005.5 — Design standard
 
-Status: draft for review. Normative design quality, UX/UI, accessibility, media and visual-verification requirements for AWDF. Follow [product](product.md), [knowledge](knowledge.md), [editorial](editorial.md), [SEO](seo.md), [design workflow](../workflows/design-production.md) and [decision governance](../decision-rules/governance.md). Detailed build and deployment procedures belong to AWDF-006. No fixed theme, component registry, design software or image-generation provider is required.
+Status: draft for review. Normative design quality, UX/UI, accessibility, media and visual-verification requirements for AWDF. Follow [product](product.md), [knowledge](knowledge.md), [editorial](editorial.md), [SEO](seo.md), [design workflow](../workflows/design-production.md) and [decision governance](../decision-rules/governance.md). See [development standard](development.md) for source/build requirements; deployment procedures are reserved for AWDF-006.2. No fixed theme, component registry, design software or image-generation provider is required.
 
 ## 1. Design objective
 
