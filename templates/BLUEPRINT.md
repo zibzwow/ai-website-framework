@@ -1,0 +1,61 @@
+# Website concept — agent-maintained Blueprint
+
+- Project / hostname:
+- Framework commit:
+- Draft revision / immutable review reference:
+- Brief and relevant input references:
+- Status: draft / limited product draft / ready for full concept review (select actual; approval recorded in DECISIONS.md)
+
+## Product direction
+
+- Audience, market, language, purpose, genuine site identity:
+- Recommended site type and rationale:
+- Reader tasks and expected outcomes:
+- Scope, exclusions and constraints:
+- Research basis and important limitations:
+
+## Route map
+
+| Page ID | Route | Role / primary reader task | Locale | Navigation | Sitemap intent |
+|---|---|---|---|---|---|
+| | / | | | | |
+
+Distinguish required pages from explicitly conditional optional pages. Mark proposed search intents as hypotheses unless backed by inspected research.
+
+## Per-page plan (repeat or combine in a compact table for a small site)
+
+### [Page ID] — [route]
+
+- Distinct value and primary intent; secondary topics:
+- Required coverage / ordered material sections and IDs:
+- Optional groups and permitted alternatives:
+- Evidence references, needs, gaps and treatment:
+- Required and preferred contextual links (destination/anchor and purpose):
+- Metadata direction; explicitly fixed values if any:
+- Hero/visual needs and image slot references (if applicable):
+- Reader next step:
+
+## Navigation and journeys
+
+- Header / footer / other discovery paths:
+- Required contextual connections and meaningful reader journeys:
+- Locale routing, if applicable:
+
+## Visual direction and image plan
+
+Link design proposal once available. For each planned asset, record location, purpose, origin (illustration / genuine screenshot / provided media), required or optional status, permitted fallback, rights/privacy constraints. A slot is not an actual asset. No fake screenshot or invented asset path.
+
+## Protected scope and permitted variance
+
+- Material decisions proposed for protection:
+- Explicitly flexible implementation choices / optional omissions:
+- Changes requiring new authorization:
+
+## Review readiness
+
+- Open evidence gaps and material blockers:
+- Missing modules / checks not performed:
+- Referenced artifacts to review:
+- Next action:
+
+Never self-approve this document. The actual decision, scope, revision and evidence belong in DECISIONS.md.
