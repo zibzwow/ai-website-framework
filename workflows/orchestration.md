@@ -1,6 +1,6 @@
 # AWDF-002 — Agent orchestration
 
-Status: draft for review. Normative behavioral instructions for agents using AWDF; not executable code. Adaptive discovery is available in [01-discovery.md](01-discovery.md). State and governance are available in [project state](../decision-rules/project-state.md) and [decision governance](../decision-rules/governance.md). Product, knowledge, editorial, SEO and design planning are available in [02-planning.md](02-planning.md). The [editorial production workflow](editorial-production.md) defines writing/review; the [SEO workflow](seo-production.md) covers research, on-page and technical review; the [design workflow](design-production.md) covers art direction, asset production and visual review. The [development workflow](03-development.md) covers editable source and local preview. The [release workflow](05-release.md) defines isolated candidate preparation and authorized deployment; integrated QA/maintenance remains planned. Use INDEX.md to determine availability.
+Status: draft for review. Normative behavioral instructions for agents using AWDF; not executable code. Adaptive discovery is available in [01-discovery.md](01-discovery.md). State and governance are available in [project state](../decision-rules/project-state.md) and [decision governance](../decision-rules/governance.md). Product, knowledge, editorial, SEO and design planning are available in [02-planning.md](02-planning.md). The [editorial production workflow](editorial-production.md) defines writing/review; the [SEO workflow](seo-production.md) covers research, on-page and technical review; the [design workflow](design-production.md) covers art direction, asset production and visual review. The [development workflow](03-development.md) covers editable source and local preview. The [release workflow](05-release.md) defines isolated candidate preparation and authorized deployment; [Integrated QA](04-quality-assurance.md), [maintenance](06-maintenance.md) and the [production overview](production.md) are now available in draft. Reusable QA tools and actual pilot validation remain planned. Use INDEX.md to determine availability.
 
 ## 1. Operating loop
 
@@ -42,7 +42,7 @@ Before each stage, check required modules in INDEX.md. A planned, unavailable or
 | Discovery | Adaptive discovery; knowledge standard and library catalog |
 | Concept | Planning; product, knowledge, SEO research/workflow, editorial, design workflow and standard; applicable playbook (limited planning draft if actual mandatory inputs/modules or required visual evidence are unavailable) |
 | Development | Development workflow and standard; editorial production, SEO workflow, design workflow and applicable knowledge, content, SEO and design standards |
-| QA | Integrated QA workflow; release standard and candidate preparation; relevant standards; verification tools when available (local development checks are not a full QA gate) |
+| QA | Integrated QA workflow, Definition of Done, release standard and candidate preparation; relevant standards; available verification tools (planned reusable toolkit is not required if equivalent actual checks can be performed) |
 | Release | Release workflow and standard; QA and deployment evidence |
 | Maintenance | Maintenance workflow; relevant standards and regression QA |
 | State and approval handling | Project state and governance rules throughout |
@@ -56,7 +56,7 @@ The stage sequence governs new projects; maintenance can reuse verified outputs 
 | Discovery | Essential inputs known, relevant evidence and gaps recorded, material gaps resolved or scope explicitly narrowed | Ask for critical missing information or propose bounded scope |
 | Concept | Routes/intents, actual representative visual references, visual direction, image plan, key assumptions and scope recorded; explicit approval of that exact concept | Present a concise proposal and wait for approval |
 | Development | Approved concept implemented in editable source; reproducible preview built; known deviations resolved | Fix within scope; seek approval for substantive deviations |
-| QA | Exact isolated release candidate prepared, required pre-release checks performed, evidence attached, no unresolved blocking defects; that candidate explicitly approved | Fix and recheck, or report blocked/not run; do not advance |
+| QA | Exact isolated release candidate prepared, applicable mandatory pre-release checks performed with evidence, no unresolved blocking defects; that candidate explicitly approved | Fix and recheck, or report blocked/not run; do not advance |
 | Release | Approved exact candidate, explicit publication authorization and target prerequisites before deployment; required production checks pass after authorized deployment | Prepare local deliverables only; disclose unverified production behavior |
 | Maintenance | Scoped work complete, affected approvals respected, relevant checks passed | Correct regressions or return to relevant gate |
 

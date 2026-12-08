@@ -8,7 +8,7 @@ Maintain two lightweight Markdown records in the authorized website workspace, n
 
 - PROJECT-STATE.md is a mutable checkpoint: what is currently known, what actually happened, blockers, and the next action.
 - DECISIONS.md is an append-only logical ledger: consequential decisions, scope, revision, approval evidence, supersession, and revocation. Never overwrite an earlier decision to make history appear different. Corrections are new entries.
-- BRIEF.md is the input and evidence inventory; BLUEPRINT.md is the concept once defined; QA.md records actual checks when available. Link to these rather than duplicating their contents into state.
+- BRIEF.md is the input and evidence inventory; BLUEPRINT.md is the concept once defined; QA.md aggregates actual checks for the exact candidate (see [integrated QA](../workflows/04-quality-assurance.md)). Link to these rather than duplicating their contents into state.
 - Source code, assets, build output, version history and test evidence are primary evidence of implementation. State summarizes them; it does not prove them.
 
 Use [state template](../templates/PROJECT-STATE.md) and [decision template](../templates/DECISIONS.md). These are agent-maintained records. A specialist is not required to fill them out. Keep them outside public site output and never include credentials, personal account data, private keys or unnecessary private chat contents.

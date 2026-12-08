@@ -1,6 +1,6 @@
 # AWDF-003 — Adaptive Discovery
 
-Status: draft for review. Follow AGENTS.md and orchestration.md for authority, routing and stage gates. This module defines how to gather project inputs, not how to design or publish the website. Use the [knowledge standard](../standards/knowledge.md) and [library catalog](../knowledge/CATALOG.md) for source discovery and selection. Other professional standards are later modules; use INDEX.md to check availability. Follow [project state](../decision-rules/project-state.md) and [decision governance](../decision-rules/governance.md) to record progress and decisions.
+Status: draft for review. Follow AGENTS.md and orchestration.md for authority, routing and stage gates. This module defines how to gather project inputs, not how to design or publish the website. Use the [knowledge standard](../standards/knowledge.md) and [library catalog](../knowledge/CATALOG.md) for source discovery and selection. All professional standards are available in draft; use INDEX.md to check availability. Follow [project state](../decision-rules/project-state.md) and [decision governance](../decision-rules/governance.md) to record progress and decisions.
 
 ## 1. Objective
 

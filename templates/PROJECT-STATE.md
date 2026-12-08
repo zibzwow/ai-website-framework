@@ -49,7 +49,9 @@ Decision evidence belongs in DECISIONS.md; unknown or unresolved binding does no
 
 ## QA and publication
 
-- QA evidence / remaining checks:
+- QA.md evidence / exact candidate readiness / remaining pre-release checks:
+- Production-only checks deferred and prerequisites:
+- Timing summary (elapsed and active specialist time if observed; unknown otherwise):
 - Publication status (not authorized / authorized but not deployed / deployed but unverified / verified / unknown):
 - Authorized destination and candidate (if any):
 - Actual deployment / indexing evidence (if any):

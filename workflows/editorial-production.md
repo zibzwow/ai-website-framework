@@ -1,6 +1,6 @@
 # Editorial production — Writer → Editor → verification
 
-Status: draft for review. This workflow is a content subtask within authorized site development or maintenance. Follow the stage gates in [orchestration](orchestration.md); the main development and release workflows are still separate. Do not start full Development from a partial Concept draft.
+Status: draft for review. This workflow is a content subtask within authorized site development or maintenance. Follow the stage gates in [orchestration](orchestration.md); the main [development](03-development.md), [integrated QA](04-quality-assurance.md) and [release](05-release.md) workflows govern lifecycle gates. Do not start full Development from a partial Concept draft.
 
 ## Inputs
 
