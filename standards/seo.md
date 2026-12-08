@@ -1,6 +1,6 @@
 # AWDF-005.4 — SEO standard
 
-Status: draft for review. Normative on-page and technical search quality requirements for AWDF sites. This is not a ranking guarantee or a link-acquisition playbook. Apply [product](product.md), [knowledge](knowledge.md), [editorial](editorial.md), [SEO workflow](../workflows/seo-production.md), and [governance](../decision-rules/governance.md). See [development standard](development.md) for source/build requirements. Deployment implementation and infrastructure-specific checks belong to AWDF-006.2; automated QA to AWDF-007.
+Status: draft for review. Normative on-page and technical search quality requirements for AWDF sites. This is not a ranking guarantee or a link-acquisition playbook. Apply [product](product.md), [knowledge](knowledge.md), [editorial](editorial.md), [SEO workflow](../workflows/seo-production.md), and [governance](../decision-rules/governance.md). See [development standard](development.md) for source/build requirements. See [release standard](release.md) and [static hosting playbook](../playbooks/static-hosting.md) for infrastructure-specific requirements; automated QA belongs to AWDF-007.
 
 ## 1. Objective and scope
 

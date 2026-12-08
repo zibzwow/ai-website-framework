@@ -17,7 +17,7 @@ This is the authoritative module map for the architecture draft. Read only modul
 | Decision ledger | [templates/DECISIONS.md](templates/DECISIONS.md) | Draft available (AWDF-004) |
 | Site concept record | [templates/BLUEPRINT.md](templates/BLUEPRINT.md) | Draft available (AWDF-005.1) |
 | QA format | templates/ | Planned |
-| Site concept and planning | [workflows/02-planning.md](workflows/02-planning.md) | Draft available for all five professional planning standards (AWDF-005.1–005.5); development available; release and integrated QA pending |
+| Site concept and planning | [workflows/02-planning.md](workflows/02-planning.md) | Draft available for all five professional planning standards (AWDF-005.1–005.5); development and release instructions available; integrated QA pending |
 | Architecture, page intent and product scope | [standards/product.md](standards/product.md) | Draft available (AWDF-005.1) |
 | Content quality and editorial review | [standards/editorial.md](standards/editorial.md) | Draft available (AWDF-005.3) |
 | Writer and Editor workflow | [workflows/editorial-production.md](workflows/editorial-production.md) | Draft available (AWDF-005.3) |
@@ -41,7 +41,10 @@ This is the authoritative module map for the architecture draft. Read only modul
 | Source architecture, build and security | [standards/development.md](standards/development.md) | Draft available (AWDF-006.1) |
 | Website implementation and local verification | [workflows/03-development.md](workflows/03-development.md) | Draft available (AWDF-006.1) |
 | Project technical handoff and build instructions | [templates/SITE-README.md](templates/SITE-README.md) | Draft available (AWDF-006.1) |
-| Release and hosting requirements | standards/release.md; workflows/05-release.md | Planned (AWDF-006.2) |
+| Release and hosting requirements | [standards/release.md](standards/release.md) | Draft available (AWDF-006.2) |
+| Candidate preparation and authorized deployment | [workflows/05-release.md](workflows/05-release.md) | Draft available (AWDF-006.2); integrated QA pending |
+| Infrastructure selection and normalization | [playbooks/static-hosting.md](playbooks/static-hosting.md) | Draft available (AWDF-006.2) |
+| Candidate and deployment handoff | [templates/RELEASE.md](templates/RELEASE.md) | Draft available (AWDF-006.2) |
 | Integrated QA and maintenance | workflows/04-quality-assurance.md; workflows/06-maintenance.md | Planned (AWDF-006.3) |
 | Reusable verification scripts | tools/ | Planned (AWDF-007) |
 | Orchestration acceptance scenarios | [examples/orchestration-scenarios.md](examples/orchestration-scenarios.md) | Draft available (AWDF-002); not executed |
@@ -53,6 +56,7 @@ This is the authoritative module map for the architecture draft. Read only modul
 | SEO acceptance scenarios | [examples/seo-scenarios.md](examples/seo-scenarios.md) | Draft available (AWDF-005.4); not executed |
 | Design acceptance scenarios | [examples/design-scenarios.md](examples/design-scenarios.md) | Draft available (AWDF-005.5); not executed |
 | Development acceptance scenarios | [examples/development-scenarios.md](examples/development-scenarios.md) | Draft available (AWDF-006.1); not executed |
+| Release acceptance scenarios | [examples/release-scenarios.md](examples/release-scenarios.md) | Draft available (AWDF-006.2); not executed |
 | Further synthetic examples and pilot cases | examples/ | Planned (AWDF-007/008) |
 
 When a document becomes available, update its status and link in the same change. A missing required module is a blocker for claiming full AWDF compliance; the agent may still help in an explicitly scoped draft mode.
