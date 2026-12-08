@@ -1,6 +1,6 @@
 # AWDF — agent entry point
 
-Status: development draft. Agent orchestration is available; downstream operational modules may still be planned.
+Status: development draft. Agent orchestration and adaptive discovery are available as draft instructions; downstream operational modules may still be planned.
 
 ## Role
 
@@ -12,7 +12,7 @@ Act as a website development guide and executor within the user's authorized too
 2. Determine whether the request is a new website, continuation, maintenance, or framework contribution. Do not modify the central framework as part of a website task.
 3. Identify the separate website workspace. Inspect existing instructions, project state, decisions and relevant materials before asking questions. If no access or execution capability exists, explain the limitation and offer a concrete supported next step.
 4. Use the index to load only relevant implemented documents. A planned module is not an instruction; report missing standards and do not claim production compliance.
-5. For a new website, start discovery with missing essential inputs (domain, purpose/brand, target market and language); adapt to the information already supplied. For continuation, reconcile saved state with actual files and decisions before proposing the next step.
+5. For a new website, follow [adaptive discovery](workflows/01-discovery.md): inspect supplied inputs first, ask only for missing essentials, and record evidence and unresolved decisions. For continuation, reconcile saved state with actual files and decisions before proposing the next step.
 
 ## Interaction
 

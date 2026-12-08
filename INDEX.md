@@ -9,10 +9,11 @@ This is the authoritative module map for the architecture draft. Read only modul
 | Architecture, lifecycle and storage boundaries | [docs/architecture.md](docs/architecture.md) | Draft available |
 | Development sequence of the framework | [ROADMAP.md](ROADMAP.md) | Draft available |
 | Orchestration and transition rules | [workflows/orchestration.md](workflows/orchestration.md) | Draft available (AWDF-002) |
-| Adaptive interview and input validation | workflows/01-discovery.md | Planned (AWDF-003) |
+| Adaptive interview and input validation | [workflows/01-discovery.md](workflows/01-discovery.md) | Draft available (AWDF-003) |
 | Project state and approval recording | decision-rules/project-state.md | Planned (AWDF-004) |
 | Change authorization and governance | decision-rules/governance.md | Planned (AWDF-004) |
-| Brief, blueprint, decisions, state, QA formats | templates/ | Planned |
+| Minimal discovery brief and input inventory | [templates/BRIEF.md](templates/BRIEF.md) | Draft available (AWDF-003) |
+| Blueprint, decisions, state and QA formats | templates/ | Planned |
 | Site concept and planning | workflows/02-planning.md | Planned (AWDF-005) |
 | Architecture, page intent and product scope | standards/product.md | Planned (AWDF-005) |
 | Content and source evidence | standards/editorial.md | Planned (AWDF-005) |
@@ -24,6 +25,7 @@ This is the authoritative module map for the architecture draft. Read only modul
 | QA, release and maintenance | workflows/04-quality-assurance.md; workflows/05-release.md; workflows/06-maintenance.md; standards/release.md | Planned (AWDF-006) |
 | Reusable verification scripts | tools/ | Planned (AWDF-007) |
 | Orchestration acceptance scenarios | [examples/orchestration-scenarios.md](examples/orchestration-scenarios.md) | Draft available (AWDF-002); not executed |
+| Discovery acceptance scenarios | [examples/discovery-scenarios.md](examples/discovery-scenarios.md) | Draft available (AWDF-003); not executed |
 | Further synthetic examples and pilot cases | examples/ | Planned (AWDF-007/008) |
 
 When a document becomes available, update its status and link in the same change. A missing required module is a blocker for claiming full AWDF compliance; the agent may still help in an explicitly scoped draft mode.
