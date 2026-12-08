@@ -29,7 +29,7 @@ Do not edit generated output as the primary source. Link project decisions, Blue
 - Actual build command(s) and working directory:
 - Local preview command and actual address:
 - Actual generated preview directory:
-- Intended separate release output (later release standard):
+- Separate release build command and actual output path (if available; see RELEASE.md and release standard):
 - Output ownership, safe clean procedure and public-file inclusion boundary:
 - Expected route mapping and environment-specific configuration:
 

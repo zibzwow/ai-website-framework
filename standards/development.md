@@ -1,6 +1,6 @@
 # AWDF-006.1 — Development standard
 
-Status: draft for review. Normative source, build, local preview, security and maintainability requirements. Follow the [development workflow](../workflows/03-development.md), [product](product.md), [editorial](editorial.md), [knowledge](knowledge.md), [SEO](seo.md), [design](design.md) and [governance](../decision-rules/governance.md). Release, integrated QA and reusable QA tools are separate tasks. This document does not authorize deployment or claim a validated production workflow.
+Status: draft for review. Normative source, build, local preview, security and maintainability requirements. Follow the [development workflow](../workflows/03-development.md), [product](product.md), [editorial](editorial.md), [knowledge](knowledge.md), [SEO](seo.md), [design](design.md) and [governance](../decision-rules/governance.md). Follow the [release standard](release.md) for candidate preparation and hosting. Integrated QA and reusable QA tools are separate tasks. This document does not authorize deployment or claim a validated production workflow.
 
 ## 1. Architecture decision
 
@@ -26,7 +26,7 @@ Use an editable project workspace separate from AWDF. An illustrative structure 
       originals/                # authorized source assets; private if needed
       tools/                    # build/preview/check scripts when applicable
       preview/                  # generated local preview
-      release/                  # generated publication candidate; later standard
+      release/                  # generated publication candidate; see release standard
       qa/                       # internal evidence and reports
 
 Additional internal planning files and source references may live elsewhere in the authorized project. Do not duplicate source bodies just to match this example. Identify actual source-of-truth paths, not illustrative directory names, in README.md. Only approved public files may reach the deployment document root. Exclude project documentation, knowledge, drafts, source-only templates, original restricted assets, QA reports, credentials, repository metadata, tooling and dependency folders by an explicit build allowlist or equivalent verified boundary. A private repo does not make its deployed contents private.
@@ -51,11 +51,11 @@ Use JavaScript only for actual interactions (such as menus, disclosure, TOC, or 
 
 ## 5. Build and reproducibility
 
-Provide documented commands for the actual environment to build a clean local preview and serve it on loopback or approved access-controlled environment. Provide a clear path for a separate production build under the later release standard. Pin dependencies or record exact tested versions and lockfiles where applicable; prefer standard-library tools for simple sites if adequate. No unnecessary dependency or live AI/API requirement to rebuild static pages.
+Provide documented commands for the actual environment to build a clean local preview and serve it on loopback or approved access-controlled environment. Provide a documented separate production build under the release standard. Pin dependencies or record exact tested versions and lockfiles where applicable; prefer standard-library tools for simple sites if adequate. No unnecessary dependency or live AI/API requirement to rebuild static pages.
 
 Use explicit input/output directories, safe path resolution, deterministic page ordering and stable configuration. Avoid absolute developer-machine paths, ambient environment surprises, unpinned remote downloads and nondeterministic content in build output. If a date or other intentionally variable input affects output, record it; do not claim byte-identical reproducibility without testing. Build into a distinct authorized output directory; refuse unsafe paths or overlap with source/private files. Only clean generated output identified as owned by the build; never recursively delete an unknown directory, follow an unsafe symlink or remove user work. Validate build success and expected output; failed builds do not replace the last usable candidate without a clear recorded reason.
 
-Preview is local or access-controlled by default, with noindex as an additional directive. Keep environment-specific configuration explicit; preview policies cannot leak into an authorized release and release indexability cannot leak into a public preview. Do not publish, deploy or enable indexing during Development. In this revision local preview is the supported development output; exact production configuration and candidate packaging are addressed by AWDF-006.2.
+Preview is local or access-controlled by default, with noindex as an additional directive. Keep environment-specific configuration explicit; preview policies cannot leak into an authorized release and release indexability cannot leak into a public preview. Do not publish, deploy or enable indexing during Development. Local preview is the Development output; exact production configuration and candidate packaging are defined in the release standard. An isolated candidate may be built before its approval; it may not be publicly deployed.
 
 ## 6. Asset delivery and external dependencies
 
