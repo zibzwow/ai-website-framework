@@ -5,7 +5,7 @@
 - Draft revision / immutable review reference:
 - Brief and relevant input references:
 - Selected knowledge snapshot IDs and immutable references (or explicit absence):
-- Status: draft / limited product draft / ready for full concept review (select actual; approval recorded in DECISIONS.md)
+- Status: draft / limited planning draft / ready for full concept review (select actual; approval recorded in DECISIONS.md)
 
 ## Product direction
 
@@ -49,7 +49,11 @@ Distinguish required pages from explicitly conditional optional pages. Mark prop
 
 ## Visual direction and image plan
 
-Link design proposal once available. For each planned asset, record location, purpose, origin (illustration / genuine screenshot / provided media), required or optional status, permitted fallback, rights/privacy constraints. A slot is not an actual asset. No fake screenshot or invented asset path.
+- ART-DIRECTION.md and exact visual concept reference(s), including desktop/mobile representative layouts:
+- IMAGE-PLAN.md and approved/required/optional asset scope (or explicitly no planned images):
+- Material design decisions, protected original asset references and flexible implementation choices:
+
+Follow the design standard. A planned slot, visual moodboard, wireframe or mockup is not an actual final asset or verified implementation. No fake screenshot or invented asset path.
 
 ## Protected scope and permitted variance
 
