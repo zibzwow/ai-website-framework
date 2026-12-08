@@ -1,6 +1,6 @@
 # AWDF-002 — Agent orchestration
 
-Status: draft for review. Normative behavioral instructions for agents using AWDF; not executable code. Adaptive discovery is available in [01-discovery.md](01-discovery.md). State and governance are available in [project state](../decision-rules/project-state.md) and [decision governance](../decision-rules/governance.md). Product, knowledge, editorial and SEO planning are available in [02-planning.md](02-planning.md). The [editorial production workflow](editorial-production.md) defines the writing/review subtask; The [SEO workflow](seo-production.md) covers research, on-page and technical review. Design and release workflows remain separate modules. Use INDEX.md to determine availability.
+Status: draft for review. Normative behavioral instructions for agents using AWDF; not executable code. Adaptive discovery is available in [01-discovery.md](01-discovery.md). State and governance are available in [project state](../decision-rules/project-state.md) and [decision governance](../decision-rules/governance.md). Product, knowledge, editorial, SEO and design planning are available in [02-planning.md](02-planning.md). The [editorial production workflow](editorial-production.md) defines writing/review; the [SEO workflow](seo-production.md) covers research, on-page and technical review; the [design workflow](design-production.md) covers art direction, asset production and visual review. Development and release modules remain planned. Use INDEX.md to determine availability.
 
 ## 1. Operating loop
 
@@ -40,8 +40,8 @@ Before each stage, check required modules in INDEX.md. A planned, unavailable or
 | Stage | Required module families once implemented |
 |---|---|
 | Discovery | Adaptive discovery; knowledge standard and library catalog |
-| Concept | Planning; product, knowledge, SEO research/workflow, editorial, design; applicable playbook (limited planning draft while mandatory modules are unavailable; no full Concept gate) |
-| Development | Development workflow and standard; editorial production, SEO workflow and applicable knowledge, content, SEO and design standards |
+| Concept | Planning; product, knowledge, SEO research/workflow, editorial, design workflow and standard; applicable playbook (limited planning draft if actual mandatory inputs/modules or required visual evidence are unavailable) |
+| Development | Development workflow and standard; editorial production, SEO workflow, design workflow and applicable knowledge, content, SEO and design standards |
 | QA | QA workflow; relevant standards; verification tools when available |
 | Release | Release workflow and standard; QA and deployment evidence |
 | Maintenance | Maintenance workflow; relevant standards and regression QA |
@@ -54,7 +54,7 @@ The stage sequence governs new projects; maintenance can reuse verified outputs 
 | Stage | Advance only when | Otherwise |
 |---|---|---|
 | Discovery | Essential inputs known, relevant evidence and gaps recorded, material gaps resolved or scope explicitly narrowed | Ask for critical missing information or propose bounded scope |
-| Concept | Routes/intents, visual direction, image plan, key assumptions and scope recorded; explicit approval of that exact concept | Present a concise proposal and wait for approval |
+| Concept | Routes/intents, actual representative visual references, visual direction, image plan, key assumptions and scope recorded; explicit approval of that exact concept | Present a concise proposal and wait for approval |
 | Development | Approved concept implemented in editable source; reproducible preview built; known deviations resolved | Fix within scope; seek approval for substantive deviations |
 | QA | Required checks performed, evidence attached, no unresolved blocking defects; release candidate approved | Fix and recheck, or report blocked/not run; do not advance |
 | Release | Explicit publication authorization for the verified candidate and target; required deployment checks pass | Prepare local deliverables only; disclose unverified production behavior |

@@ -41,7 +41,7 @@ For every proposed page record:
 - Ordered content groups with stable IDs for material sections/anchors; identify required coverage and optional groups, with any permitted alternative or fallback. A page-level Hero, if useful, has a purpose rather than a mandatory visual format.
 - Important contextual links and their purpose; required destinations/anchors vs preferred connections; expected next reader action.
 - Metadata direction and any expressly fixed values; no forced final wording at product planning unless the specialist approves exact wording.
-- Image/visual needs, if any, including purpose, intended origin, required/optional status and fallback. Full design standard follows in AWDF-005.5.
+- Image/visual needs, if any, including purpose, intended origin, required/optional status and fallback. Follow the [design standard](design.md) and [design workflow](../workflows/design-production.md).
 
 Choose the structure to serve the task. Possible structures include overview, product explainer, comparison, step-by-step guide, support reference and editorial article. These are descriptive patterns, not layout enums. Do not require a fixed section count, Hero, FAQ, table, cards or a fixed component registry. Use sections and hierarchy only when useful. Preserve a clear main subject and a meaningful reading order.
 
@@ -69,4 +69,4 @@ Before accepting implementation, compare actual pages and meaningful links to th
 
 ## 8. Provenance and limitations
 
-Adapted from the planning principles in [Site Blueprint v1.0, exact revision ec674c7](https://github.com/zibzwow/site-generator/blob/ec674c7f0a1d8c4636ef93f5350851b0d4898b50/docs/site-blueprint-v1.md), notably reader tasks, evidence gaps, planned links/media, explicit variance and independent semantic review. This standard deliberately does not inherit the Site Generator schema, importer, registry or strict per-component matching. The 120-minute target and agent adherence still require pilot evidence. Other professional standards are pending; see INDEX.md.
+Adapted from the planning principles in [Site Blueprint v1.0, exact revision ec674c7](https://github.com/zibzwow/site-generator/blob/ec674c7f0a1d8c4636ef93f5350851b0d4898b50/docs/site-blueprint-v1.md), notably reader tasks, evidence gaps, planned links/media, explicit variance and independent semantic review. This standard deliberately does not inherit the Site Generator schema, importer, registry or strict per-component matching. The 120-minute target and agent adherence still require pilot evidence. See INDEX.md for current module status.

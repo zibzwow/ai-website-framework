@@ -1,6 +1,6 @@
 # AWDF roadmap
 
-Status: proposed. AWDF-001 architecture accepted for continuation by the Product Owner in conversation; PR #1 remains unmerged. AWDF-002 accepted for continuation by the Product Owner in conversation; PR #2 remains unmerged. AWDF-003 accepted for continuation by the Product Owner in conversation; PR #3 remains unmerged. AWDF-004 accepted for continuation by the Product Owner in conversation; PR #4 remains unmerged. AWDF-005.1 accepted for continuation by the Product Owner in conversation; PR #5 remains unmerged. AWDF-005.2 accepted for continuation by the Product Owner in conversation; PR #6 remains unmerged. AWDF-005.3 accepted for continuation by the Product Owner in conversation; PR #7 remains unmerged. AWDF-005.4 draft is proposed for review.
+Status: proposed. AWDF-001 architecture accepted for continuation by the Product Owner in conversation; PR #1 remains unmerged. AWDF-002 accepted for continuation by the Product Owner in conversation; PR #2 remains unmerged. AWDF-003 accepted for continuation by the Product Owner in conversation; PR #3 remains unmerged. AWDF-004 accepted for continuation by the Product Owner in conversation; PR #4 remains unmerged. AWDF-005.1 accepted for continuation by the Product Owner in conversation; PR #5 remains unmerged. AWDF-005.2 accepted for continuation by the Product Owner in conversation; PR #6 remains unmerged. AWDF-005.3 accepted for continuation by the Product Owner in conversation; PR #7 remains unmerged. AWDF-005.4 accepted for continuation by the Product Owner in conversation; PR #8 remains unmerged. AWDF-005.5 draft is proposed for review.
 
 | ID | Deliverable | Acceptance target |
 |---|---|---|
@@ -19,4 +19,4 @@ Status: proposed. AWDF-001 architecture accepted for continuation by the Product
 
 v1.0 readiness: validated workflow, no blocking defects in pilot release candidates, no mandatory manual coding, documented limitations and a measured attempt at the 120-minute target. Test at least one junior-led pilot and test portability across available agents before claiming team-wide readiness.
 
-Next proposed task after AWDF-005.4 approval: AWDF-005.5. Do not implement all future modules at once.
+Next proposed task after AWDF-005.5 approval: AWDF-006. The five professional standards form a complete draft Concept method; development, release, automated checks and actual agent validation are still pending. Do not implement all future modules at once.

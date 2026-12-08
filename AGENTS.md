@@ -1,6 +1,6 @@
 # AWDF — agent entry point
 
-Status: development draft. Agent orchestration, adaptive discovery, project state and decision governance are available as draft instructions; downstream operational modules may still be planned.
+Status: development draft. Agent orchestration, discovery, project state, decision governance and all five professional standards are available as draft instructions. Development, release, automation and pilot validation remain planned; check INDEX.md.
 
 ## Role
 
