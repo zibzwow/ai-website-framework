@@ -1,0 +1,28 @@
+# AWDF — agent navigation
+
+This is the authoritative module map for the architecture draft. Read only modules relevant to the task. **Planned** paths are reserved, not available instructions; do not attempt to open them as if they exist.
+
+| Need | Document | Status |
+|---|---|---|
+| Entry point, role, bootstrap, authority | [AGENTS.md](AGENTS.md) | Draft available |
+| Specialist start instructions | [README.md](README.md) | Draft available |
+| Architecture, lifecycle and storage boundaries | [docs/architecture.md](docs/architecture.md) | Draft available |
+| Development sequence of the framework | [ROADMAP.md](ROADMAP.md) | Draft available |
+| Orchestration and transition rules | workflows/orchestration.md | Planned (AWDF-002) |
+| Adaptive interview and input validation | workflows/01-discovery.md | Planned (AWDF-003) |
+| Project state and approval recording | decision-rules/project-state.md | Planned (AWDF-004) |
+| Change authorization and governance | decision-rules/governance.md | Planned (AWDF-004) |
+| Brief, blueprint, decisions, state, QA formats | templates/ | Planned |
+| Site concept and planning | workflows/02-planning.md | Planned (AWDF-005) |
+| Architecture, page intent and product scope | standards/product.md | Planned (AWDF-005) |
+| Content and source evidence | standards/editorial.md | Planned (AWDF-005) |
+| SEO, metadata, semantic mapping, internal links | standards/seo.md | Planned (AWDF-005) |
+| UX/UI, art direction, assets | standards/design.md | Planned (AWDF-005) |
+| Brand Portal / Brand Landing adaptations | playbooks/ | Planned (AWDF-005) |
+| Global/GEO knowledge input guidance | knowledge/ | Planned (AWDF-005) |
+| Website implementation | workflows/03-development.md; standards/development.md | Planned (AWDF-006) |
+| QA, release and maintenance | workflows/04-quality-assurance.md; workflows/05-release.md; workflows/06-maintenance.md; standards/release.md | Planned (AWDF-006) |
+| Reusable verification scripts | tools/ | Planned (AWDF-007) |
+| Synthetic examples and pilot cases | examples/ | Planned (AWDF-007/008) |
+
+When a document becomes available, update its status and link in the same change. A missing required module is a blocker for claiming full AWDF compliance; the agent may still help in an explicitly scoped draft mode.
