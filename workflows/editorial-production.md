@@ -6,7 +6,7 @@ Status: draft for review. This workflow is a content subtask within authorized s
 
 - Approved Blueprint and relevant decisions (or explicit limited draft scope).
 - Project Brief, selected knowledge snapshots and scoped claim/source references.
-- [Editorial standard](../standards/editorial.md), selected [profile](../standards/editorial-profiles.md), [knowledge standard](../standards/knowledge.md), applicable SEO requirements when available.
+- [Editorial standard](../standards/editorial.md), selected [profile](../standards/editorial-profiles.md), [knowledge standard](../standards/knowledge.md), [SEO standard](../standards/seo.md) and applicable [SEO map/workflow](seo-production.md).
 - Current page source for maintenance, and any approved fixed text, metadata or assets.
 
 Read actual inputs; identify gaps and current revisions before drafting. Do not require the specialist to produce individual writing prompts.
