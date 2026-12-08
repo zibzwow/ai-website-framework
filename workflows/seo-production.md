@@ -1,6 +1,6 @@
 # SEO production — research → map → implementation → audit
 
-Status: draft for review. This is a subworkflow of Concept, Development, QA and Maintenance. Follow [SEO standard](../standards/seo.md), [product](../standards/product.md), [knowledge](../standards/knowledge.md), [editorial](../standards/editorial.md) and governance. Design, development, release and integrated QA instructions are available in draft; reusable automated QA tools remain pending. Do not bypass Concept approval or publication authorization.
+Status: draft for review. This is a subworkflow of Concept, Development, QA and Maintenance. Follow [SEO standard](../standards/seo.md), [product](../standards/product.md), [knowledge](../standards/knowledge.md), [editorial](../standards/editorial.md) and governance. Design, development, release and integrated QA instructions are available in draft; the [static QA utility](../tools/README.md) is available. Do not bypass Concept approval or publication authorization.
 
 ## A. Research (before architecture approval)
 

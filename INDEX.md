@@ -48,7 +48,9 @@ This is the authoritative module map for the integrated workflow draft. Read onl
 | Integrated lifecycle and Definition of Done | [workflows/production.md](workflows/production.md) | Draft available (AWDF-006.3) |
 | Integrated quality assurance | [workflows/04-quality-assurance.md](workflows/04-quality-assurance.md) | Draft available (AWDF-006.3) |
 | Maintenance and regression review | [workflows/06-maintenance.md](workflows/06-maintenance.md) | Draft available (AWDF-006.3) |
-| Reusable verification scripts | tools/ | Planned (AWDF-007) |
+| Portable static QA toolkit | [tools/README.md](tools/README.md) | Draft available (AWDF-007) |
+| Static candidate audit CLI | [tools/site_qa.py](tools/site_qa.py) | Implemented; see test evidence |
+| Synthetic toolkit regression tests | [tools/test_site_qa.py](tools/test_site_qa.py) | Implemented |
 | Orchestration acceptance scenarios | [examples/orchestration-scenarios.md](examples/orchestration-scenarios.md) | Draft available (AWDF-002); not executed |
 | Discovery acceptance scenarios | [examples/discovery-scenarios.md](examples/discovery-scenarios.md) | Draft available (AWDF-003); not executed |
 | State and governance acceptance scenarios | [examples/state-decision-scenarios.md](examples/state-decision-scenarios.md) | Draft available (AWDF-004); not executed |
@@ -60,6 +62,6 @@ This is the authoritative module map for the integrated workflow draft. Read onl
 | Development acceptance scenarios | [examples/development-scenarios.md](examples/development-scenarios.md) | Draft available (AWDF-006.1); not executed |
 | Release acceptance scenarios | [examples/release-scenarios.md](examples/release-scenarios.md) | Draft available (AWDF-006.2); not executed |
 | Integrated production acceptance scenarios | [examples/production-scenarios.md](examples/production-scenarios.md) | Draft available (AWDF-006.3); not executed |
-| Further synthetic examples and pilot cases | examples/ | Planned (AWDF-007/008) |
+| Further pilot cases | examples/ | Planned (AWDF-008) |
 
 When a document becomes available, update its status and link in the same change. A missing required module is a blocker for claiming full AWDF compliance; the agent may still help in an explicitly scoped draft mode.

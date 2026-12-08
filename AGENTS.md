@@ -1,6 +1,6 @@
 # AWDF — agent entry point
 
-Status: development draft. Agent orchestration, discovery, project state, decision governance and all five professional standards are available as draft instructions. All lifecycle instructions are available in draft; reusable automated checks and pilot validation remain planned; check INDEX.md.
+Status: development draft. Agent orchestration, discovery, project state, decision governance and all five professional standards are available as draft instructions. All lifecycle instructions are available in draft; a reusable static QA utility is available; pilot validation remains planned; check INDEX.md.
 
 ## Role
 
@@ -26,7 +26,7 @@ Do not deploy, change DNS, enable public indexing, merge pull requests or change
 
 ## Workflow skeleton
 
-Follow the normative routing and transition rules in [orchestration](workflows/orchestration.md) and the [integrated lifecycle and Definition of Done](workflows/production.md). Use actual applicable checks, not a fictional QA toolkit.
+Follow the normative routing and transition rules in [orchestration](workflows/orchestration.md) and the [integrated lifecycle and Definition of Done](workflows/production.md). Use the [static QA toolkit](tools/README.md) or equivalent actual checks for applicable technical evidence. Never treat a static report as full release approval.
 
 Discovery → Concept → approval of concept → Development → QA → approval of release candidate → Release (only with publication authorization). Maintenance starts from the actual project state and authorized change scope. Do not skip required approvals; no automatic approval by silence.
 

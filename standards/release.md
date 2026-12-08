@@ -1,6 +1,6 @@
 # AWDF-006.2 — Release standard
 
-Status: draft for review. Defines isolated production candidate, hosting contract, explicit deployment/indexing authority, safe handoff and production verification. Follow [development](development.md), [SEO](seo.md), [design](design.md), [knowledge](knowledge.md), [release workflow](../workflows/05-release.md), [hosting playbook](../playbooks/static-hosting.md) and [governance](../decision-rules/governance.md). Follow [integrated QA](../workflows/04-quality-assurance.md) for final aggregation. Reusable checks and live pilots remain pending. This document does not grant infrastructure access or publication authority.
+Status: draft for review. Defines isolated production candidate, hosting contract, explicit deployment/indexing authority, safe handoff and production verification. Follow [development](development.md), [SEO](seo.md), [design](design.md), [knowledge](knowledge.md), [release workflow](../workflows/05-release.md), [hosting playbook](../playbooks/static-hosting.md) and [governance](../decision-rules/governance.md). Follow [integrated QA](../workflows/04-quality-assurance.md) for final aggregation. A [static QA utility](../tools/README.md) is available; live pilots remain pending. This document does not grant infrastructure access or publication authority.
 
 ## 1. Release contract and status
 

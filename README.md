@@ -14,7 +14,7 @@ For an existing project:
 
 > Продолжи работу над сайтом по AWDF. Сначала изучи состояние проекта и утверждённые решения.
 
-The agent must verify the accessible framework revision, identify the project workspace and distinguish implemented instructions from planned modules. The integrated workflow is available in draft at [Production workflow](workflows/production.md). It is not yet a validated team method; reusable QA automation and agent trials remain planned.
+The agent must verify the accessible framework revision, identify the project workspace and distinguish implemented instructions from planned modules. The integrated workflow is available in draft at [Production workflow](workflows/production.md). It is not yet a validated team method; a [portable static QA utility](tools/README.md) is available; agent trials remain planned.
 
 ## Goals
 
