@@ -4,6 +4,7 @@
 - Framework commit:
 - Draft revision / immutable review reference:
 - Brief and relevant input references:
+- Selected knowledge snapshot IDs and immutable references (or explicit absence):
 - Status: draft / limited product draft / ready for full concept review (select actual; approval recorded in DECISIONS.md)
 
 ## Product direction
@@ -29,7 +30,7 @@ Distinguish required pages from explicitly conditional optional pages. Mark prop
 - Distinct value and primary intent; secondary topics:
 - Required coverage / ordered material sections and IDs:
 - Optional groups and permitted alternatives:
-- Evidence references, needs, gaps and treatment:
+- Evidence references, needs, gaps and treatment (include claim/source IDs and applicable scope):
 - Required and preferred contextual links (destination/anchor and purpose):
 - Metadata direction; explicitly fixed values if any:
 - Hero/visual needs and image slot references (if applicable):

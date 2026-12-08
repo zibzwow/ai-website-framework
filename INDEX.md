@@ -17,14 +17,17 @@ This is the authoritative module map for the architecture draft. Read only modul
 | Decision ledger | [templates/DECISIONS.md](templates/DECISIONS.md) | Draft available (AWDF-004) |
 | Site concept record | [templates/BLUEPRINT.md](templates/BLUEPRINT.md) | Draft available (AWDF-005.1) |
 | QA format | templates/ | Planned |
-| Site concept and planning | [workflows/02-planning.md](workflows/02-planning.md) | Draft available for product planning (AWDF-005.1); other standards pending |
+| Site concept and planning | [workflows/02-planning.md](workflows/02-planning.md) | Draft available for product and knowledge planning (AWDF-005.1–005.2); editorial, SEO and design pending |
 | Architecture, page intent and product scope | [standards/product.md](standards/product.md) | Draft available (AWDF-005.1) |
 | Content and source evidence | standards/editorial.md | Planned (AWDF-005) |
 | SEO, metadata, semantic mapping, internal links | standards/seo.md | Planned (AWDF-005) |
 | UX/UI, art direction, assets | standards/design.md | Planned (AWDF-005) |
 | Brand Portal adaptation | [playbooks/brand-portal.md](playbooks/brand-portal.md) | Draft available (AWDF-005.1) |
 | Brand Landing adaptation | [playbooks/brand-landing.md](playbooks/brand-landing.md) | Draft available (AWDF-005.1) |
-| Global/GEO knowledge input guidance | knowledge/ | Planned (AWDF-005) |
+| Global/GEO knowledge selection and evidence | [standards/knowledge.md](standards/knowledge.md) | Draft available (AWDF-005.2) |
+| Reusable knowledge library navigation | [knowledge/README.md](knowledge/README.md) | Draft available (AWDF-005.2) |
+| Registered knowledge snapshots | [knowledge/CATALOG.md](knowledge/CATALOG.md) | Available; initially empty |
+| Reusable knowledge snapshot format | [templates/KNOWLEDGE.md](templates/KNOWLEDGE.md) | Draft available (AWDF-005.2) |
 | Website implementation | workflows/03-development.md; standards/development.md | Planned (AWDF-006) |
 | QA, release and maintenance | workflows/04-quality-assurance.md; workflows/05-release.md; workflows/06-maintenance.md; standards/release.md | Planned (AWDF-006) |
 | Reusable verification scripts | tools/ | Planned (AWDF-007) |
@@ -32,6 +35,7 @@ This is the authoritative module map for the architecture draft. Read only modul
 | Discovery acceptance scenarios | [examples/discovery-scenarios.md](examples/discovery-scenarios.md) | Draft available (AWDF-003); not executed |
 | State and governance acceptance scenarios | [examples/state-decision-scenarios.md](examples/state-decision-scenarios.md) | Draft available (AWDF-004); not executed |
 | Product planning acceptance scenarios | [examples/product-scenarios.md](examples/product-scenarios.md) | Draft available (AWDF-005.1); not executed |
+| Knowledge acceptance scenarios | [examples/knowledge-scenarios.md](examples/knowledge-scenarios.md) | Draft available (AWDF-005.2); not executed |
 | Further synthetic examples and pilot cases | examples/ | Planned (AWDF-007/008) |
 
 When a document becomes available, update its status and link in the same change. A missing required module is a blocker for claiming full AWDF compliance; the agent may still help in an explicitly scoped draft mode.
