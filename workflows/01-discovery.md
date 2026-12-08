@@ -1,6 +1,6 @@
 # AWDF-003 — Adaptive Discovery
 
-Status: draft for review. Follow AGENTS.md and orchestration.md for authority, routing and stage gates. This module defines how to gather project inputs, not how to design or publish the website. Full knowledge selection, professional standards and project-state rules are later modules; use INDEX.md to check availability.
+Status: draft for review. Follow AGENTS.md and orchestration.md for authority, routing and stage gates. This module defines how to gather project inputs, not how to design or publish the website. Full knowledge selection and professional standards are later modules; use INDEX.md to check availability. Follow [project state](../decision-rules/project-state.md) and [decision governance](../decision-rules/governance.md) to record progress and decisions.
 
 ## 1. Objective
 
@@ -87,4 +87,4 @@ If a material scope reduction is required, ask for agreement. Concept still requ
 
 ## 7. Validation
 
-See [discovery scenarios](../examples/discovery-scenarios.md) for acceptance expectations. They are synthetic fixtures, not observed AI test results. Later state/governance rules will define how to persist decisions and resume; meanwhile record the actual brief, known blockers and next action without inventing approvals.
+See [discovery scenarios](../examples/discovery-scenarios.md) for acceptance expectations. They are synthetic fixtures, not observed AI test results. Persist the actual brief, known blockers and next action according to the linked state and governance rules, without inventing approvals.
