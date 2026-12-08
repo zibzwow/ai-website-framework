@@ -1,10 +1,10 @@
-# Concept planning — AWDF-005.1
+# Concept planning — AWDF-005.1–005.2
 
-Status: product and knowledge planning available in draft. Editorial, SEO and design standards remain pending at this revision. Do not present a product-only draft as a complete approved Concept under AWDF.
+Status: product and knowledge planning available in draft. Editorial, SEO and design standards remain pending at this revision. Do not present a partial planning draft as a complete approved Concept under AWDF.
 
 ## Inputs
 
-Read the project brief, source inventory, state, decisions, [product standard](../standards/product.md) the [knowledge standard](../standards/knowledge.md) and applicable playbook. Follow [orchestration](orchestration.md) and [governance](../decision-rules/governance.md). Check INDEX.md for other applicable standards before attempting their work.
+Read the project brief, source inventory, state, decisions, [product standard](../standards/product.md), the [knowledge standard](../standards/knowledge.md) and applicable playbook. Follow [orchestration](orchestration.md) and [governance](../decision-rules/governance.md). Check INDEX.md for other applicable standards before attempting their work.
 
 ## Procedure
 
