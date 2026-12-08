@@ -1,6 +1,6 @@
 # AWDF — agent navigation
 
-This is the authoritative module map for the architecture draft. Read only modules relevant to the task. **Planned** paths are reserved, not available instructions; do not attempt to open them as if they exist.
+This is the authoritative module map for the integrated workflow draft. Read only modules relevant to the task. **Planned** paths are reserved, not available instructions; do not attempt to open them as if they exist.
 
 | Need | Document | Status |
 |---|---|---|
@@ -16,8 +16,8 @@ This is the authoritative module map for the architecture draft. Read only modul
 | State checkpoint | [templates/PROJECT-STATE.md](templates/PROJECT-STATE.md) | Draft available (AWDF-004) |
 | Decision ledger | [templates/DECISIONS.md](templates/DECISIONS.md) | Draft available (AWDF-004) |
 | Site concept record | [templates/BLUEPRINT.md](templates/BLUEPRINT.md) | Draft available (AWDF-005.1) |
-| QA format | templates/ | Planned |
-| Site concept and planning | [workflows/02-planning.md](workflows/02-planning.md) | Draft available for all five professional planning standards (AWDF-005.1–005.5); development and release instructions available; integrated QA pending |
+| Overall QA and release-candidate checklist | [templates/QA.md](templates/QA.md) | Draft available (AWDF-006.3) |
+| Site concept and planning | [workflows/02-planning.md](workflows/02-planning.md) | Draft available for all five professional planning standards (AWDF-005.1–005.5); all lifecycle instructions available in draft |
 | Architecture, page intent and product scope | [standards/product.md](standards/product.md) | Draft available (AWDF-005.1) |
 | Content quality and editorial review | [standards/editorial.md](standards/editorial.md) | Draft available (AWDF-005.3) |
 | Writer and Editor workflow | [workflows/editorial-production.md](workflows/editorial-production.md) | Draft available (AWDF-005.3) |
@@ -42,10 +42,12 @@ This is the authoritative module map for the architecture draft. Read only modul
 | Website implementation and local verification | [workflows/03-development.md](workflows/03-development.md) | Draft available (AWDF-006.1) |
 | Project technical handoff and build instructions | [templates/SITE-README.md](templates/SITE-README.md) | Draft available (AWDF-006.1) |
 | Release and hosting requirements | [standards/release.md](standards/release.md) | Draft available (AWDF-006.2) |
-| Candidate preparation and authorized deployment | [workflows/05-release.md](workflows/05-release.md) | Draft available (AWDF-006.2); integrated QA pending |
+| Candidate preparation and authorized deployment | [workflows/05-release.md](workflows/05-release.md) | Draft available (AWDF-006.2) |
 | Infrastructure selection and normalization | [playbooks/static-hosting.md](playbooks/static-hosting.md) | Draft available (AWDF-006.2) |
 | Candidate and deployment handoff | [templates/RELEASE.md](templates/RELEASE.md) | Draft available (AWDF-006.2) |
-| Integrated QA and maintenance | workflows/04-quality-assurance.md; workflows/06-maintenance.md | Planned (AWDF-006.3) |
+| Integrated lifecycle and Definition of Done | [workflows/production.md](workflows/production.md) | Draft available (AWDF-006.3) |
+| Integrated quality assurance | [workflows/04-quality-assurance.md](workflows/04-quality-assurance.md) | Draft available (AWDF-006.3) |
+| Maintenance and regression review | [workflows/06-maintenance.md](workflows/06-maintenance.md) | Draft available (AWDF-006.3) |
 | Reusable verification scripts | tools/ | Planned (AWDF-007) |
 | Orchestration acceptance scenarios | [examples/orchestration-scenarios.md](examples/orchestration-scenarios.md) | Draft available (AWDF-002); not executed |
 | Discovery acceptance scenarios | [examples/discovery-scenarios.md](examples/discovery-scenarios.md) | Draft available (AWDF-003); not executed |
@@ -57,6 +59,7 @@ This is the authoritative module map for the architecture draft. Read only modul
 | Design acceptance scenarios | [examples/design-scenarios.md](examples/design-scenarios.md) | Draft available (AWDF-005.5); not executed |
 | Development acceptance scenarios | [examples/development-scenarios.md](examples/development-scenarios.md) | Draft available (AWDF-006.1); not executed |
 | Release acceptance scenarios | [examples/release-scenarios.md](examples/release-scenarios.md) | Draft available (AWDF-006.2); not executed |
+| Integrated production acceptance scenarios | [examples/production-scenarios.md](examples/production-scenarios.md) | Draft available (AWDF-006.3); not executed |
 | Further synthetic examples and pilot cases | examples/ | Planned (AWDF-007/008) |
 
 When a document becomes available, update its status and link in the same change. A missing required module is a blocker for claiming full AWDF compliance; the agent may still help in an explicitly scoped draft mode.

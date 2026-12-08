@@ -1,6 +1,6 @@
 # AWDF-006.2 — Release standard
 
-Status: draft for review. Defines isolated production candidate, hosting contract, explicit deployment/indexing authority, safe handoff and production verification. Follow [development](development.md), [SEO](seo.md), [design](design.md), [knowledge](knowledge.md), [release workflow](../workflows/05-release.md), [hosting playbook](../playbooks/static-hosting.md) and [governance](../decision-rules/governance.md). Integrated QA (AWDF-006.3), reusable checks and live pilots remain pending. This document does not grant infrastructure access or publication authority.
+Status: draft for review. Defines isolated production candidate, hosting contract, explicit deployment/indexing authority, safe handoff and production verification. Follow [development](development.md), [SEO](seo.md), [design](design.md), [knowledge](knowledge.md), [release workflow](../workflows/05-release.md), [hosting playbook](../playbooks/static-hosting.md) and [governance](../decision-rules/governance.md). Follow [integrated QA](../workflows/04-quality-assurance.md) for final aggregation. Reusable checks and live pilots remain pending. This document does not grant infrastructure access or publication authority.
 
 ## 1. Release contract and status
 
@@ -45,7 +45,7 @@ Verify expected DNS/hostname mappings, TLS prerequisites including intended alia
 
 ## 6. Pre-release and post-deployment checks
 
-Before candidate approval, perform required local checks on exact public bytes, content/rights review, SEO, design, security/public boundary, clean build, configuration review and test-server behavior where applicable. Record actual tools/results, failures, not-run checks and genuine N/A reasons. Integrated QA defines final stage aggregation; until it is available, this module permits scoped isolated preparation only, not a full AWDF release gate. Do not equate packaging with approval.
+Before candidate approval, perform required local checks on exact public bytes, content/rights review, SEO, design, security/public boundary, clean build, configuration review and test-server behavior where applicable. Record actual tools/results, failures, not-run checks and genuine N/A reasons. Integrated QA defines final stage aggregation and required pre-release evidence. Do not equate packaging with approval.
 
 Before actual deployment confirm the exact candidate approval and permissions, correct target, applicable hosting prerequisites, rollback and unresolved check treatment. If no access, provide a concrete manual handoff and record not deployed. Operator deployment reports and pipeline IDs establish only what they actually show; inspect independent HTTP evidence where available.
 

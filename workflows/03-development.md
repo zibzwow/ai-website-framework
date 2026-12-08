@@ -1,6 +1,6 @@
 # Development — approved concept to editable static implementation
 
-Status: draft for review (AWDF-006.1). Local implementation and initial verification only. Release preparation is defined in [release workflow](05-release.md); integrated QA/maintenance is still planned. No full release readiness claim. Follow [development standard](../standards/development.md), [orchestration](orchestration.md), [project state](../decision-rules/project-state.md) and [governance](../decision-rules/governance.md).
+Status: draft for review (AWDF-006.1). Local implementation and initial verification only. Release preparation is defined in [release workflow](05-release.md); follow [integrated QA](04-quality-assurance.md) after local development. No full release readiness claim. Follow [development standard](../standards/development.md), [orchestration](orchestration.md), [project state](../decision-rules/project-state.md) and [governance](../decision-rules/governance.md).
 
 ## Inputs and start condition
 
@@ -28,4 +28,4 @@ Read the approved Blueprint and exact decision evidence, brief, selected source 
 
 ## Exit
 
-Provide editable source, actual reproducible local preview, build/preview instructions, actual initial verification results, reviewed asset references and state. No unresolved blocking implementation defect may be represented as complete. After development, an isolated release candidate may be prepared using the release workflow, before the final candidate approval. Full integrated QA and release approval remain separate gates; with this draft revision report the missing integrated QA module and do not claim full release readiness or deploy under AWDF. Do not deploy or enable indexing. Synthetic [acceptance scenarios](../examples/development-scenarios.md) have not yet been executed.
+Provide editable source, actual reproducible local preview, build/preview instructions, actual initial verification results, reviewed asset references and state. No unresolved blocking implementation defect may be represented as complete. After development, an isolated release candidate may be prepared using the release workflow, before the final candidate approval. Full integrated QA and release approval remain separate gates. Continue to integrated QA against the actual isolated candidate; do not claim readiness merely from development checks. Do not deploy or enable indexing. Synthetic [acceptance scenarios](../examples/development-scenarios.md) have not yet been executed.
