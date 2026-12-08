@@ -14,6 +14,7 @@
 - Reader tasks and expected outcomes:
 - Scope, exclusions and constraints:
 - Research basis and important limitations:
+- SEO-MAP.md reference, research market/language, validated observations vs hypotheses, priority rationale:
 - Editorial profile, intended register, language/locale conventions and permitted page-level variations:
 
 ## Route map
@@ -34,6 +35,7 @@ Distinguish required pages from explicitly conditional optional pages. Mark prop
 - Optional groups and permitted alternatives:
 - Evidence references, needs, gaps and treatment (include claim/source IDs and applicable scope):
 - Required and preferred contextual links (destination/anchor and purpose):
+- Target query cluster(s), intent evidence and primary destination (link SEO map):
 - Metadata direction; explicitly fixed values if any:
 - Hero/visual needs and image slot references (if applicable):
 - Reader next step:
@@ -43,6 +45,7 @@ Distinguish required pages from explicitly conditional optional pages. Mark prop
 - Header / footer / other discovery paths:
 - Required contextual connections and meaningful reader journeys:
 - Locale routing, if applicable:
+- Canonical host and URL policy; index/sitemap intent; actual alternate-language relationships if applicable:
 
 ## Visual direction and image plan
 

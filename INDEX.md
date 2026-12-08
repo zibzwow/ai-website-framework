@@ -17,13 +17,16 @@ This is the authoritative module map for the architecture draft. Read only modul
 | Decision ledger | [templates/DECISIONS.md](templates/DECISIONS.md) | Draft available (AWDF-004) |
 | Site concept record | [templates/BLUEPRINT.md](templates/BLUEPRINT.md) | Draft available (AWDF-005.1) |
 | QA format | templates/ | Planned |
-| Site concept and planning | [workflows/02-planning.md](workflows/02-planning.md) | Draft available for product, knowledge and editorial planning (AWDF-005.1–005.3); SEO and design pending |
+| Site concept and planning | [workflows/02-planning.md](workflows/02-planning.md) | Draft available for product, knowledge, editorial and SEO planning (AWDF-005.1–005.4); design pending |
 | Architecture, page intent and product scope | [standards/product.md](standards/product.md) | Draft available (AWDF-005.1) |
 | Content quality and editorial review | [standards/editorial.md](standards/editorial.md) | Draft available (AWDF-005.3) |
 | Writer and Editor workflow | [workflows/editorial-production.md](workflows/editorial-production.md) | Draft available (AWDF-005.3) |
 | Editorial voice selection | [standards/editorial-profiles.md](standards/editorial-profiles.md) | Draft available (AWDF-005.3) |
 | Editorial QA record | [templates/EDITORIAL-QA.md](templates/EDITORIAL-QA.md) | Draft available (AWDF-005.3) |
-| SEO, metadata, semantic mapping, internal links | standards/seo.md | Planned (AWDF-005) |
+| SEO, metadata, semantic mapping, internal links | [standards/seo.md](standards/seo.md) | Draft available (AWDF-005.4) |
+| SEO research and implementation review | [workflows/seo-production.md](workflows/seo-production.md) | Draft available (AWDF-005.4) |
+| Keyword, intent and SERP research record | [templates/SEO-MAP.md](templates/SEO-MAP.md) | Draft available (AWDF-005.4) |
+| Technical and on-page SEO audit | [templates/SEO-QA.md](templates/SEO-QA.md) | Draft available (AWDF-005.4) |
 | UX/UI, art direction, assets | standards/design.md | Planned (AWDF-005) |
 | Brand Portal adaptation | [playbooks/brand-portal.md](playbooks/brand-portal.md) | Draft available (AWDF-005.1) |
 | Brand Landing adaptation | [playbooks/brand-landing.md](playbooks/brand-landing.md) | Draft available (AWDF-005.1) |
@@ -40,6 +43,7 @@ This is the authoritative module map for the architecture draft. Read only modul
 | Product planning acceptance scenarios | [examples/product-scenarios.md](examples/product-scenarios.md) | Draft available (AWDF-005.1); not executed |
 | Knowledge acceptance scenarios | [examples/knowledge-scenarios.md](examples/knowledge-scenarios.md) | Draft available (AWDF-005.2); not executed |
 | Editorial acceptance scenarios | [examples/editorial-scenarios.md](examples/editorial-scenarios.md) | Draft available (AWDF-005.3); not executed |
+| SEO acceptance scenarios | [examples/seo-scenarios.md](examples/seo-scenarios.md) | Draft available (AWDF-005.4); not executed |
 | Further synthetic examples and pilot cases | examples/ | Planned (AWDF-007/008) |
 
 When a document becomes available, update its status and link in the same change. A missing required module is a blocker for claiming full AWDF compliance; the agent may still help in an explicitly scoped draft mode.
