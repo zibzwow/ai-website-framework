@@ -22,6 +22,10 @@ Use status such as user-confirmed, source-supported, proposed, unknown, conflict
 - Relevant design/asset constraints and rights or approval gaps.
 - Explicit exclusions, delegated decisions and deferred deployment constraints.
 
+## Selected knowledge snapshots
+
+Record catalog ID, exact immutable snapshot reference, scope, access and review status, or explicitly state none found. Do not copy restricted source bodies. See the knowledge standard.
+
 ## Evidence and research inventory
 
 | ID / path / URL | Type | Inspected? | As-of / market scope | Supports / limitations |
