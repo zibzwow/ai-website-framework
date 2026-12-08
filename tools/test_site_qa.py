@@ -129,6 +129,12 @@ class StaticQA(unittest.TestCase):
         self.assertFalse(data["release_approved"])
         self.assertTrue(data["not_verified"])
 
+    def test_xml_dtd_rejected(self):
+        (self.root / "sitemap.xml").write_text(
+            '<!DOCTYPE urlset [<!ENTITY x "test">]><urlset>&x;</urlset>',
+            encoding="utf-8")
+        self.assertIn("SITEMAP_PARSE", self.codes())
+
     def test_external_reference_not_fetched(self):
         self.change("index.html", "/topic/#details", "https://external.test/page")
         result = self.audit()

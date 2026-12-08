@@ -169,7 +169,10 @@ class Audit:
     def scan(self):
         if not self.root.is_dir() or self.root.is_symlink():
             raise ValueError("audit root must be an existing real directory")
-        for directory, dirs, names in os.walk(self.root, followlinks=False):
+        def onerror(error):
+            raise error
+
+        for directory, dirs, names in os.walk(self.root, followlinks=False, onerror=onerror):
             folder = Path(directory)
             for name in sorted(dirs + names):
                 path = folder / name
@@ -327,8 +330,8 @@ class Audit:
         else:
             try:
                 # Reject DTD/entity declarations before standard-library XML parsing.
-                data = sitemap.read_bytes()
-                if re.search(rb"<!\s*(?:DOCTYPE|ENTITY)", data, re.I):
+                data = sitemap.read_text(encoding="utf-8-sig")
+                if re.search(r"<!\s*(?:DOCTYPE|ENTITY)", data, re.I):
                     raise ValueError("DTD not allowed")
                 tree = ET.fromstring(data)
                 ns = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
@@ -344,7 +347,7 @@ class Audit:
                     self.add("PREVIEW_SITEMAP", "sitemap.xml", "Preview exposes sitemap URLs", "warning")
                 elif self.profile == "release" and (set(urls) != expected or len(urls) != len(set(urls))):
                     self.add("SITEMAP_SET", "sitemap.xml", "URLs differ from intended indexable route set or contain duplicates")
-            except (ET.ParseError, ValueError):
+            except (ET.ParseError, ValueError, UnicodeError):
                 self.add("SITEMAP_PARSE", "sitemap.xml", "Invalid/unsupported sitemap; expected a simple XML urlset")
         if "robots.txt" not in self.inventory:
             self.add("MISSING_ROBOTS", "robots.txt", "Missing explicit robots policy")

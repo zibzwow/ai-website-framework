@@ -1,0 +1,18 @@
+name: Static QA smoke tests
+on:
+  pull_request:
+    paths:
+      - 'tools/**'
+      - '.github/workflows/static-qa.yml'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 --version
+      - run: python3 -m unittest discover -s tools -p test_site_qa.py -v

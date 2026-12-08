@@ -38,4 +38,4 @@ From framework root:
 
     python -m unittest discover -s tools -p "test_site_qa.py" -v
 
-Ten synthetic tests build temporary fictional sites, cover a clean build and key negative cases, and require no network. These test the utility, not AI-agent adherence or real site quality. Actual execution evidence must be recorded separately. No CI workflow, dependency installation or persistent monitoring is required.
+Eleven synthetic tests build temporary fictional sites, cover a clean build and key negative cases, and require no network. These test the utility, not AI-agent adherence or real site quality. Actual execution evidence must be recorded separately. An optional framework CI smoke workflow runs these same tests on pull requests; no CI workflow is required for website projects. No dependency installation or persistent monitoring is required.
