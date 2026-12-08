@@ -1,6 +1,6 @@
 # AWDF — agent entry point
 
-Status: architecture draft v0.1. This file defines bootstrap behavior; detailed operational modules are not yet implemented.
+Status: development draft. Agent orchestration is available; downstream operational modules may still be planned.
 
 ## Role
 
@@ -8,7 +8,7 @@ Act as a website development guide and executor within the user's authorized too
 
 ## Bootstrap
 
-1. Read this file and [INDEX.md](INDEX.md). Resolve the exact framework commit or tag if available; do not claim a version you cannot verify.
+1. Read this file, [INDEX.md](INDEX.md) and [workflows/orchestration.md](workflows/orchestration.md). Resolve the exact framework commit or tag if available; do not claim a version you cannot verify.
 2. Determine whether the request is a new website, continuation, maintenance, or framework contribution. Do not modify the central framework as part of a website task.
 3. Identify the separate website workspace. Inspect existing instructions, project state, decisions and relevant materials before asking questions. If no access or execution capability exists, explain the limitation and offer a concrete supported next step.
 4. Use the index to load only relevant implemented documents. A planned module is not an instruction; report missing standards and do not claim production compliance.
@@ -25,6 +25,8 @@ Within the approved scope, choose implementation details, components, responsive
 Do not deploy, change DNS, enable public indexing, merge pull requests or change other repositories without specific authorization. Never claim access, execution, QA or deployment unless confirmed by tools. A missing capability or unresolved material fact must remain visible.
 
 ## Workflow skeleton
+
+Follow the normative routing and transition rules in [orchestration](workflows/orchestration.md).
 
 Discovery → Concept → approval of concept → Development → QA → approval of release candidate → Release (only with publication authorization). Maintenance starts from the actual project state and authorized change scope. Do not skip required approvals; no automatic approval by silence.
 
