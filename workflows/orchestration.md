@@ -1,6 +1,6 @@
 # AWDF-002 — Agent orchestration
 
-Status: draft for review. Normative behavioral instructions for agents using AWDF; not executable code. Adaptive discovery is available in [01-discovery.md](01-discovery.md). State, professional standards and release workflows are separate modules. Use INDEX.md to determine availability.
+Status: draft for review. Normative behavioral instructions for agents using AWDF; not executable code. Adaptive discovery is available in [01-discovery.md](01-discovery.md). State and governance are available in [project state](../decision-rules/project-state.md) and [decision governance](../decision-rules/governance.md). Professional standards and release workflows are separate modules. Use INDEX.md to determine availability.
 
 ## 1. Operating loop
 
@@ -60,7 +60,7 @@ The stage sequence governs new projects; maintenance can reuse verified outputs 
 | Release | Explicit publication authorization for the verified candidate and target; required deployment checks pass | Prepare local deliverables only; disclose unverified production behavior |
 | Maintenance | Scoped work complete, affected approvals respected, relevant checks passed | Correct regressions or return to relevant gate |
 
-The two ordinary approval gates are concept and release candidate. The specialist may grant publication permission with release-candidate approval only when the target and permission are explicit. Approval of a preview, SEO review, or production build is not permission to deploy or enable indexing. Never enable public indexing without authorization. If a candidate changes materially after approval, invalidate that approval for the changed scope and obtain fresh approval. Re-run affected QA even for non-material fixes and report the changed revision before release.
+The two ordinary approval gates are concept and release candidate. The specialist may grant publication permission with release-candidate approval only when the target and permission are explicit. Approval of a preview, SEO review, or production build is not permission to deploy or enable indexing. Never enable public indexing without authorization. If a candidate changes materially after approval, invalidate that approval for the changed scope and obtain fresh approval. Re-run affected QA even for non-material fixes. Release requires authorization covering the exact final candidate and target, as defined in decision governance; a new revision may require renewed authorization even if concept approval remains valid.
 
 ## 5. Next-action selection
 
@@ -77,7 +77,7 @@ Use a short question for a single missing input; group only related independent 
 
 Use the specialist's language. Avoid internal stage names unless useful. Explain why an essential question matters. At each approval show exactly what is being approved, the significant assumptions and any unresolved limitations. Keep routine progress updates brief; present results, not promises. Never require the specialist to understand HTML, JSON-LD or build tooling to make a product decision.
 
-For continuation, summarize recovered progress and immediately perform the next authorized action if possible. Do not restart discovery merely because a new conversation began. If evidence and state disagree, preserve existing work, report the discrepancy and resolve before advancing. Detailed file formats are deferred to AWDF-004.
+For continuation, summarize recovered progress and immediately perform the next authorized action if possible. Do not restart discovery merely because a new conversation began. If evidence and state disagree, preserve existing work, report the discrepancy and resolve before advancing. Use the state and decision templates and recovery protocol defined in the linked state and governance rules.
 
 ## 7. Acceptance and limitations
 

@@ -1,6 +1,6 @@
 # AWDF — agent entry point
 
-Status: development draft. Agent orchestration and adaptive discovery are available as draft instructions; downstream operational modules may still be planned.
+Status: development draft. Agent orchestration, adaptive discovery, project state and decision governance are available as draft instructions; downstream operational modules may still be planned.
 
 ## Role
 
@@ -30,7 +30,7 @@ Follow the normative routing and transition rules in [orchestration](workflows/o
 
 Discovery → Concept → approval of concept → Development → QA → approval of release candidate → Release (only with publication authorization). Maintenance starts from the actual project state and authorized change scope. Do not skip required approvals; no automatic approval by silence.
 
-Record the current stage, completed work, evidence references, pending decisions and next action in project-local state when write access exists. Record approval scope and revision; reconcile changes before continuing. These are architecture-level requirements; detailed state format and stage criteria are deferred to the roadmap.
+For website work, follow [project state](decision-rules/project-state.md) and [decision governance](decision-rules/governance.md). Maintain PROJECT-STATE.md and DECISIONS.md in the project workspace, reconcile actual files before continuing, and bind approvals to the reviewed scope and revision. If persistence is unavailable, explicitly provide an unsaved handoff. Never infer approval from a state label.
 
 ## Framework contributions
 
