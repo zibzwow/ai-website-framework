@@ -62,6 +62,7 @@ This is the authoritative module map for the integrated workflow draft. Read onl
 | Development acceptance scenarios | [examples/development-scenarios.md](examples/development-scenarios.md) | Draft available (AWDF-006.1); not executed |
 | Release acceptance scenarios | [examples/release-scenarios.md](examples/release-scenarios.md) | Draft available (AWDF-006.2); not executed |
 | Integrated production acceptance scenarios | [examples/production-scenarios.md](examples/production-scenarios.md) | Draft available (AWDF-006.3); not executed |
-| Further pilot cases | examples/ | Planned (AWDF-008) |
+| Controlled pilot protocol | [pilots/PROTOCOL.md](pilots/PROTOCOL.md) | Available (AWDF-008 preparation); not executed |
+| Pilot run record | [pilots/RUN-RECORD.md](pilots/RUN-RECORD.md) | Available; empty template |
 
 When a document becomes available, update its status and link in the same change. A missing required module is a blocker for claiming full AWDF compliance; the agent may still help in an explicitly scoped draft mode.

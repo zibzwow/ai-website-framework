@@ -1,6 +1,6 @@
 # AWDF — agent entry point
 
-Status: development draft. Agent orchestration, discovery, project state, decision governance and all five professional standards are available as draft instructions. All lifecycle instructions are available in draft; a reusable static QA utility is available; pilot validation remains planned; check INDEX.md.
+Status: v0.1 Alpha; controlled pilot use only. Agent orchestration, discovery, project state, decision governance and all five professional standards are available as draft instructions. All lifecycle instructions are available in draft; a reusable static QA utility is available; [pilot protocol](pilots/PROTOCOL.md) available; actual validation remains pending; check INDEX.md.
 
 ## Role
 

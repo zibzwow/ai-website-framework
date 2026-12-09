@@ -1,6 +1,6 @@
 # AWDF-001 — Repository architecture
 
-Status: proposed v0.1; review required. This document establishes the architecture, not the finished implementation.
+Status: v0.1 Alpha architecture baseline. This document describes the original architecture; consult INDEX.md for current implemented modules.
 
 ## 1. Product and responsibilities
 
@@ -62,4 +62,4 @@ Normative standards are delivered in later work. They must cover source-grounded
 - No new application, external service, fixed component registry or API dependency.
 - Later modules have clear ownership boundaries and planned acceptance criteria.
 
-This architecture is not a validated production workflow. A complete workflow, evidence-based standards, automated checks and a specialist pilot are still required.
+This architecture is not a validated production workflow. The workflow, professional standards and a static QA utility are now available for controlled pilots. Real specialist/agent validation is still required.

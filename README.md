@@ -1,6 +1,6 @@
 # AI Website Development Framework (AWDF)
 
-Status: v0.1 architecture draft. Not approved for team production use.
+Status: v0.1 Alpha — available for controlled pilots, not approved for team-wide production use.
 
 AWDF is an AI-guided website production methodology, not an application, a fixed site generator or a hosting platform. The specialist does not have to study the entire framework before starting.
 
@@ -14,7 +14,11 @@ For an existing project:
 
 > Продолжи работу над сайтом по AWDF. Сначала изучи состояние проекта и утверждённые решения.
 
-The agent must verify the accessible framework revision, identify the project workspace and distinguish implemented instructions from planned modules. The integrated workflow is available in draft at [Production workflow](workflows/production.md). It is not yet a validated team method; a [portable static QA utility](tools/README.md) is available; agent trials remain planned.
+The agent must verify the accessible framework revision, identify the project workspace and distinguish implemented instructions from planned modules. The integrated workflow is available in draft at [Production workflow](workflows/production.md). It is not yet a validated team method; a [portable static QA utility](tools/README.md) is available; agent trials are defined in the [pilot protocol](pilots/PROTOCOL.md) but have not yet been executed.
+
+## Controlled pilots
+
+Use the [pilot protocol](pilots/PROTOCOL.md) and [run record](pilots/RUN-RECORD.md). The knowledge catalog is initially empty; provide authorized applicable evidence for a real project or explicitly limit the scope. Pin the exact Alpha commit for each run. No deployment or indexing is implied by a pilot.
 
 ## Goals
 

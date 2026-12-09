@@ -1,6 +1,6 @@
 # AWDF roadmap
 
-Status: proposed. AWDF-001 architecture accepted for continuation by the Product Owner in conversation; PR #1 remains unmerged. AWDF-002 accepted for continuation by the Product Owner in conversation; PR #2 remains unmerged. AWDF-003 accepted for continuation by the Product Owner in conversation; PR #3 remains unmerged. AWDF-004 accepted for continuation by the Product Owner in conversation; PR #4 remains unmerged. AWDF-005.1 accepted for continuation by the Product Owner in conversation; PR #5 remains unmerged. AWDF-005.2 accepted for continuation by the Product Owner in conversation; PR #6 remains unmerged. AWDF-005.3 accepted for continuation by the Product Owner in conversation; PR #7 remains unmerged. AWDF-005.4 accepted for continuation by the Product Owner in conversation; PR #8 remains unmerged. AWDF-005.5 accepted for continuation by the Product Owner in conversation; PR #9 remains unmerged. AWDF-006.1 accepted for continuation by the Product Owner in conversation; PR #10 remains unmerged. AWDF-006.2 accepted for continuation by the Product Owner in conversation; PR #11 remains unmerged. AWDF-006.3 accepted for continuation by the Product Owner in conversation; PR #12 remains unmerged. AWDF-007 implementation is proposed for review.
+Status: v0.1 Alpha integration. AWDF-001 through AWDF-007 were accepted for continuation by the Product Owner in conversation; the original stacked PRs #1–#13 form the implementation history. Their exact head chain is included in the Alpha integration branch. AWDF-008 pilot protocol is prepared; actual runs and v1.0 acceptance are pending.
 
 | ID | Deliverable | Acceptance target |
 |---|---|---|
@@ -21,4 +21,4 @@ Status: proposed. AWDF-001 architecture accepted for continuation by the Product
 
 v1.0 readiness: validated workflow, no blocking defects in pilot release candidates, no mandatory manual coding, documented limitations and a measured attempt at the 120-minute target. Test at least one junior-led pilot and test portability across available agents before claiming team-wide readiness.
 
-Next proposed task after AWDF-007 approval: AWDF-008. Lifecycle instructions and a portable static QA utility are available; actual agent validation and time measurements remain pending. Do not implement all future modules at once.
+Next: execute the [controlled pilot protocol](pilots/PROTOCOL.md), record actual results and prioritize observed defects. Do not add speculative features or claim pilot success before evidence.
